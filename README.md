@@ -16,6 +16,4 @@ This article explores how quantum mechanics challenges classical intuitions abou
 
 ## Read the Article
 
-[Read the full article](Playing-Against-the-Odds.md)
-
 [Original HackMD version](https://hackmd.io/@hitenmittal/chsh-game-strategies)
